@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interview Monitoring System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background"></div>
+
+  <main class="container">
+    <header class="hero">
+      <h1>🛡️ Interview Monitoring System</h1>
+      <p>Tab Switching Detection for Online Interviews and Exams</p>
+      <div id="status" class="status active">Monitoring Active</div>
+    </header>
+    <section class="grid">
+      <div class="card">
+        <h2>📋 Instructions</h2>
+        <ul>
+          <li>Stay on this interview tab</li>
+          <li>Do not minimize the browser</li>
+          <li>Do not open other tabs or applications</li>
+          <li>All tab switches are logged automatically</li>
+        </ul>
+      </div>
+
+      <div class="card stats-card">
+        <h2>📊 Monitoring Statistics</h2>
+        <div class="stat">
+          <span class="label">Tab Switch Count</span>
+          <span class="value" id="switchCount">0</span>
+        </div>
+         <div class="stat">
+          <span class="label">Last Event</span>
+          <span class="value small" id="lastEvent">None</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card logs-card">
+      <div class="logs-header">
+        <h2>📝 Activity Logs</h2>
+        <button id="clearLogsBtn">Clear Logs</button>
+      </div>
+      <div id="logContainer" class="log-container">
+        <p class="empty">No suspicious activity detected.</p>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
